@@ -1,0 +1,10 @@
+{
+  "name": "@ai-native-agency/mcp-server-template",
+  "version": "0.1.0",
+  "description": "Production-ready TypeScript template for building Model Context Protocol (MCP) servers.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/ai-native-agency/mcp-server-template.git",
+  "homepage": "https://ai-native-agency.com/glossary/mcp",
+  "keywords": ["mcp", "model-context-protocol", "claude", "anthropic", "ai-agents", "llm-tools"],
+  "author": "AI-Native Agency <hello@ai-native-agency.com>"
+}
